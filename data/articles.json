@@ -2706,8 +2706,8 @@
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
     "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
+    "pdf_review_status": "PDF取得・解析不可",
+    "pdf_checked_at": "2026-12-11T11:33:52.349795+00:00",
     "fulltext_character_count": 0
   },
   {
@@ -2747,17 +2747,19 @@
     "jstage_url": "https://www.jstage.jst.go.jp/article/jsicm/28/1/28_28_29/_article/-char/ja/",
     "cinii_url": "記載なし",
     "doi_url": "https://doi.org/10.3918/jsicm.28_29",
-    "pdf_url": "記載なし",
+    "pdf_url": "https://www.jstage.jst.go.jp/article/jsicm/28/1/28_28_29/_pdf/-char/ja/",
     "html_url": "https://www.jstage.jst.go.jp/article/jsicm/28/1/28_28_29/_article/-char/ja/",
     "free_full_text": false,
     "retrieved_at": "2026-08-05T07:49:35.402389+00:00",
     "manual_review_status": "未確認",
-    "content_review_level": "title_and_metadata",
+    "content_review_level": "fulltext_reviewed",
     "abstract_reviewed": false,
-    "fulltext_reviewed": false,
-    "study_design": "判定不能",
-    "study_design_attributes": [],
-    "research_objective": "抄録から確認できず",
+    "fulltext_reviewed": true,
+    "study_design": "診療ガイドライン",
+    "study_design_attributes": [
+      "前向き"
+    ],
+    "research_objective": "に作成されたものである。",
     "pico_applicable": true,
     "population": "抄録から判定不能",
     "intervention_or_exposure": "抄録から判定不能",
@@ -2767,24 +2769,36 @@
     "sample_size": "記載なし",
     "number_of_facilities": "記載なし",
     "study_setting": [],
-    "key_results": [],
+    "key_results": [
+      "を評価し，診療 （診断と治療） ・看護の"
+    ],
     "key_numeric_results": [],
     "authors_conclusion": "確認できず",
     "reported_limitations": [],
     "automatic_cautions": [],
-    "extractive_summary": [],
-    "summary_sources": [],
-    "evidence_sources": {},
-    "extraction_confidence": "low",
-    "research_usability": "D",
+    "extractive_summary": [
+      "に作成されたものである。",
+      "を評価し，診療 （診断と治療） ・看護の"
+    ],
+    "summary_sources": [
+      "fulltext",
+      "results"
+    ],
+    "evidence_sources": {
+      "research_objective": "fulltext",
+      "key_results": "fulltext",
+      "study_design": "fulltext"
+    },
+    "extraction_confidence": "medium",
+    "research_usability": "B",
     "relevance": {},
     "ranking_reason": "記載なし",
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
-    "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
-    "fulltext_character_count": 0
+    "evidence_card_path": "evidence/2026/12/10.3918_jsicm.28_29.md",
+    "pdf_review_status": "本文解析済み",
+    "pdf_checked_at": "2026-12-11T11:34:05.962160+00:00",
+    "fulltext_character_count": 66785
   },
   {
     "article_key": "doi:10.3918/jsicm.27_244",
@@ -2823,17 +2837,17 @@
     "jstage_url": "https://www.jstage.jst.go.jp/article/jsicm/27/3/27_27_244/_article/-char/ja/",
     "cinii_url": "記載なし",
     "doi_url": "https://doi.org/10.3918/jsicm.27_244",
-    "pdf_url": "記載なし",
+    "pdf_url": "https://www.jstage.jst.go.jp/article/jsicm/27/3/27_27_244/_pdf/-char/ja/",
     "html_url": "https://www.jstage.jst.go.jp/article/jsicm/27/3/27_27_244/_article/-char/ja/",
     "free_full_text": false,
     "retrieved_at": "2026-08-05T07:49:35.402389+00:00",
     "manual_review_status": "未確認",
-    "content_review_level": "title_and_metadata",
+    "content_review_level": "fulltext_reviewed",
     "abstract_reviewed": false,
-    "fulltext_reviewed": false,
-    "study_design": "判定不能",
+    "fulltext_reviewed": true,
+    "study_design": "指針",
     "study_design_attributes": [],
-    "research_objective": "抄録から確認できず",
+    "research_objective": "とし，本内容を参考とすることで，薬剤師がチーム医療の一員としてICUの患者管",
     "pico_applicable": true,
     "population": "抄録から判定不能",
     "intervention_or_exposure": "抄録から判定不能",
@@ -2843,24 +2857,36 @@
     "sample_size": "記載なし",
     "number_of_facilities": "記載なし",
     "study_setting": [],
-    "key_results": [],
+    "key_results": [
+      "報告では， 薬剤師のICU"
+    ],
     "key_numeric_results": [],
     "authors_conclusion": "確認できず",
     "reported_limitations": [],
     "automatic_cautions": [],
-    "extractive_summary": [],
-    "summary_sources": [],
-    "evidence_sources": {},
-    "extraction_confidence": "low",
-    "research_usability": "D",
+    "extractive_summary": [
+      "とし，本内容を参考とすることで，薬剤師がチーム医療の一員としてICUの患者管",
+      "報告では， 薬剤師のICU"
+    ],
+    "summary_sources": [
+      "fulltext",
+      "results"
+    ],
+    "evidence_sources": {
+      "research_objective": "fulltext",
+      "key_results": "fulltext",
+      "study_design": "fulltext"
+    },
+    "extraction_confidence": "medium",
+    "research_usability": "B",
     "relevance": {},
     "ranking_reason": "記載なし",
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
-    "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
-    "fulltext_character_count": 0
+    "evidence_card_path": "evidence/2026/12/10.3918_jsicm.27_244.md",
+    "pdf_review_status": "本文解析済み",
+    "pdf_checked_at": "2026-12-11T11:34:19.339515+00:00",
+    "fulltext_character_count": 9061
   },
   {
     "article_key": "doi:10.11414/jjreanimatology.40.3_182",
