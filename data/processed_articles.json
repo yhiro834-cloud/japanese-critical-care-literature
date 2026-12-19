@@ -3208,8 +3208,8 @@
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
     "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
+    "pdf_review_status": "PDF取得・解析不可",
+    "pdf_checked_at": "2026-12-19T01:23:27.855429+00:00",
     "fulltext_character_count": 0
   },
   {
@@ -3284,8 +3284,8 @@
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
     "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
+    "pdf_review_status": "PDF取得・解析不可",
+    "pdf_checked_at": "2026-12-19T01:23:42.467177+00:00",
     "fulltext_character_count": 0
   },
   {
@@ -3362,8 +3362,8 @@
     "literature_review_status": "未判定",
     "exclusion_reason": "記載なし",
     "evidence_card_path": "記載なし",
-    "pdf_review_status": "未確認",
-    "pdf_checked_at": "記載なし",
+    "pdf_review_status": "PDF取得・解析不可",
+    "pdf_checked_at": "2026-12-19T01:23:56.933096+00:00",
     "fulltext_character_count": 0
   },
   {
